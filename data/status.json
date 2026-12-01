@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30 16:46",
- "open_tenders": 2055,
- "new_today": 136,
- "archive_size": 7657,
+ "updated": "2026-12-01 22:27",
+ "open_tenders": 2073,
+ "new_today": 164,
+ "archive_size": 7821,
  "llm_provider": null,
  "classifier": {
-  "training_examples": 13653,
-  "corpus_size": 29079,
+  "training_examples": 13903,
+  "corpus_size": 29589,
   "classes": [
    "Building Maintenance & Repairs",
    "Catering, Events & Travel",
@@ -24,35 +24,35 @@
    "Transport, Fleet & Logistics",
    "Water & Sanitation"
   ],
-  "cv_accuracy": 0.72,
-  "cv_macro_f1": 0.717,
+  "cv_accuracy": 0.726,
+  "cv_macro_f1": 0.722,
   "per_sector_f1": {
-   "Building Maintenance & Repairs": 0.739,
-   "Catering, Events & Travel": 0.719,
-   "Cleaning, Hygiene & Waste": 0.729,
-   "Construction & Civil Works": 0.759,
-   "Electrical & Energy": 0.687,
-   "Health & Medical": 0.639,
-   "ICT & Software": 0.742,
-   "Machinery, Plant & Spares": 0.576,
-   "Professional & Consulting": 0.753,
+   "Building Maintenance & Repairs": 0.741,
+   "Catering, Events & Travel": 0.718,
+   "Cleaning, Hygiene & Waste": 0.739,
+   "Construction & Civil Works": 0.745,
+   "Electrical & Energy": 0.692,
+   "Health & Medical": 0.657,
+   "ICT & Software": 0.752,
+   "Machinery, Plant & Spares": 0.584,
+   "Professional & Consulting": 0.759,
    "Property & Leasing": 0.891,
-   "Security Services": 0.812,
-   "Supplies, Printing & Uniforms": 0.711,
-   "Training & Development": 0.736,
-   "Transport, Fleet & Logistics": 0.603,
-   "Water & Sanitation": 0.664
+   "Security Services": 0.81,
+   "Supplies, Printing & Uniforms": 0.719,
+   "Training & Development": 0.747,
+   "Transport, Fleet & Logistics": 0.604,
+   "Water & Sanitation": 0.676
   }
  },
  "sector_sources": {
-  "rules": 3708,
-  "model": 2300,
-  "unclassified": 1649
+  "rules": 3779,
+  "model": 2374,
+  "unclassified": 1668
  },
  "digests": [
   {
    "profile": "Facilities services, Gauteng",
-   "new_matches": 7,
+   "new_matches": 8,
    "closing_soon": 5,
    "sent": []
   },
