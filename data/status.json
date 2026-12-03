@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02 00:07",
- "open_tenders": 2074,
- "new_today": 4,
- "archive_size": 7825,
+ "updated": "2026-12-03 05:21",
+ "open_tenders": 2050,
+ "new_today": 102,
+ "archive_size": 7927,
  "llm_provider": null,
  "classifier": {
-  "training_examples": 13907,
-  "corpus_size": 29593,
+  "training_examples": 13944,
+  "corpus_size": 29686,
   "classes": [
    "Building Maintenance & Repairs",
    "Catering, Events & Travel",
@@ -24,41 +24,41 @@
    "Transport, Fleet & Logistics",
    "Water & Sanitation"
   ],
-  "cv_accuracy": 0.726,
-  "cv_macro_f1": 0.723,
+  "cv_accuracy": 0.724,
+  "cv_macro_f1": 0.721,
   "per_sector_f1": {
-   "Building Maintenance & Repairs": 0.742,
-   "Catering, Events & Travel": 0.72,
-   "Cleaning, Hygiene & Waste": 0.737,
-   "Construction & Civil Works": 0.744,
-   "Electrical & Energy": 0.689,
+   "Building Maintenance & Repairs": 0.735,
+   "Catering, Events & Travel": 0.714,
+   "Cleaning, Hygiene & Waste": 0.727,
+   "Construction & Civil Works": 0.748,
+   "Electrical & Energy": 0.694,
    "Health & Medical": 0.658,
-   "ICT & Software": 0.75,
-   "Machinery, Plant & Spares": 0.584,
-   "Professional & Consulting": 0.761,
-   "Property & Leasing": 0.892,
-   "Security Services": 0.812,
+   "ICT & Software": 0.747,
+   "Machinery, Plant & Spares": 0.583,
+   "Professional & Consulting": 0.759,
+   "Property & Leasing": 0.898,
+   "Security Services": 0.811,
    "Supplies, Printing & Uniforms": 0.717,
    "Training & Development": 0.75,
-   "Transport, Fleet & Logistics": 0.607,
-   "Water & Sanitation": 0.678
+   "Transport, Fleet & Logistics": 0.598,
+   "Water & Sanitation": 0.679
   }
  },
  "sector_sources": {
-  "rules": 3783,
-  "model": 2373,
-  "unclassified": 1669
+  "rules": 3827,
+  "model": 2407,
+  "unclassified": 1693
  },
  "digests": [
   {
    "profile": "Facilities services, Gauteng",
-   "new_matches": 0,
+   "new_matches": 4,
    "closing_soon": 5,
    "sent": []
   },
   {
    "profile": "ICT reseller, national",
-   "new_matches": 0,
+   "new_matches": 10,
    "closing_soon": 5,
    "sent": []
   }
