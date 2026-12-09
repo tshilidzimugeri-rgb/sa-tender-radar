@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08 17:05",
- "open_tenders": 1969,
- "new_today": 107,
- "archive_size": 8433,
+ "updated": "2026-12-09 19:33",
+ "open_tenders": 1932,
+ "new_today": 100,
+ "archive_size": 8534,
  "llm_provider": null,
  "classifier": {
-  "training_examples": 14170,
-  "corpus_size": 30175,
+  "training_examples": 14217,
+  "corpus_size": 30271,
   "classes": [
    "Building Maintenance & Repairs",
    "Catering, Events & Travel",
@@ -24,41 +24,41 @@
    "Transport, Fleet & Logistics",
    "Water & Sanitation"
   ],
-  "cv_accuracy": 0.72,
-  "cv_macro_f1": 0.718,
+  "cv_accuracy": 0.725,
+  "cv_macro_f1": 0.723,
   "per_sector_f1": {
-   "Building Maintenance & Repairs": 0.725,
-   "Catering, Events & Travel": 0.709,
-   "Cleaning, Hygiene & Waste": 0.729,
-   "Construction & Civil Works": 0.746,
-   "Electrical & Energy": 0.69,
-   "Health & Medical": 0.663,
-   "ICT & Software": 0.742,
-   "Machinery, Plant & Spares": 0.571,
+   "Building Maintenance & Repairs": 0.736,
+   "Catering, Events & Travel": 0.717,
+   "Cleaning, Hygiene & Waste": 0.744,
+   "Construction & Civil Works": 0.754,
+   "Electrical & Energy": 0.692,
+   "Health & Medical": 0.66,
+   "ICT & Software": 0.75,
+   "Machinery, Plant & Spares": 0.581,
    "Professional & Consulting": 0.755,
-   "Property & Leasing": 0.884,
-   "Security Services": 0.809,
-   "Supplies, Printing & Uniforms": 0.716,
-   "Training & Development": 0.747,
-   "Transport, Fleet & Logistics": 0.61,
-   "Water & Sanitation": 0.677
+   "Property & Leasing": 0.897,
+   "Security Services": 0.81,
+   "Supplies, Printing & Uniforms": 0.717,
+   "Training & Development": 0.749,
+   "Transport, Fleet & Logistics": 0.599,
+   "Water & Sanitation": 0.676
   }
  },
  "sector_sources": {
-  "rules": 4061,
-  "model": 2572,
-  "unclassified": 1800
+  "rules": 4112,
+  "model": 2584,
+  "unclassified": 1838
  },
  "digests": [
   {
    "profile": "Facilities services, Gauteng",
-   "new_matches": 10,
+   "new_matches": 7,
    "closing_soon": 5,
    "sent": []
   },
   {
    "profile": "ICT reseller, national",
-   "new_matches": 6,
+   "new_matches": 10,
    "closing_soon": 5,
    "sent": []
   }
