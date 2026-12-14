@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09 19:33",
- "open_tenders": 1932,
- "new_today": 100,
- "archive_size": 8534,
+ "updated": "2026-12-14 22:17",
+ "open_tenders": 1616,
+ "new_today": 274,
+ "archive_size": 8809,
  "llm_provider": null,
  "classifier": {
-  "training_examples": 14217,
-  "corpus_size": 30271,
+  "training_examples": 14343,
+  "corpus_size": 30526,
   "classes": [
    "Building Maintenance & Repairs",
    "Catering, Events & Travel",
@@ -24,35 +24,35 @@
    "Transport, Fleet & Logistics",
    "Water & Sanitation"
   ],
-  "cv_accuracy": 0.725,
-  "cv_macro_f1": 0.723,
+  "cv_accuracy": 0.721,
+  "cv_macro_f1": 0.719,
   "per_sector_f1": {
-   "Building Maintenance & Repairs": 0.736,
-   "Catering, Events & Travel": 0.717,
-   "Cleaning, Hygiene & Waste": 0.744,
-   "Construction & Civil Works": 0.754,
-   "Electrical & Energy": 0.692,
-   "Health & Medical": 0.66,
-   "ICT & Software": 0.75,
-   "Machinery, Plant & Spares": 0.581,
-   "Professional & Consulting": 0.755,
-   "Property & Leasing": 0.897,
-   "Security Services": 0.81,
-   "Supplies, Printing & Uniforms": 0.717,
-   "Training & Development": 0.749,
-   "Transport, Fleet & Logistics": 0.599,
-   "Water & Sanitation": 0.676
+   "Building Maintenance & Repairs": 0.721,
+   "Catering, Events & Travel": 0.71,
+   "Cleaning, Hygiene & Waste": 0.748,
+   "Construction & Civil Works": 0.741,
+   "Electrical & Energy": 0.691,
+   "Health & Medical": 0.649,
+   "ICT & Software": 0.741,
+   "Machinery, Plant & Spares": 0.566,
+   "Professional & Consulting": 0.751,
+   "Property & Leasing": 0.889,
+   "Security Services": 0.818,
+   "Supplies, Printing & Uniforms": 0.723,
+   "Training & Development": 0.746,
+   "Transport, Fleet & Logistics": 0.622,
+   "Water & Sanitation": 0.661
   }
  },
  "sector_sources": {
-  "rules": 4112,
-  "model": 2584,
-  "unclassified": 1838
+  "rules": 4246,
+  "model": 2675,
+  "unclassified": 1888
  },
  "digests": [
   {
    "profile": "Facilities services, Gauteng",
-   "new_matches": 7,
+   "new_matches": 10,
    "closing_soon": 5,
    "sent": []
   },
