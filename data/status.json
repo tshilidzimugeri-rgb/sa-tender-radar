@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14 22:17",
- "open_tenders": 1616,
- "new_today": 274,
- "archive_size": 8809,
+ "updated": "2026-12-16 01:58",
+ "open_tenders": 1674,
+ "new_today": 275,
+ "archive_size": 9084,
  "llm_provider": null,
  "classifier": {
-  "training_examples": 14343,
-  "corpus_size": 30526,
+  "training_examples": 14502,
+  "corpus_size": 30796,
   "classes": [
    "Building Maintenance & Repairs",
    "Catering, Events & Travel",
@@ -24,30 +24,30 @@
    "Transport, Fleet & Logistics",
    "Water & Sanitation"
   ],
-  "cv_accuracy": 0.721,
-  "cv_macro_f1": 0.719,
+  "cv_accuracy": 0.725,
+  "cv_macro_f1": 0.722,
   "per_sector_f1": {
-   "Building Maintenance & Repairs": 0.721,
-   "Catering, Events & Travel": 0.71,
-   "Cleaning, Hygiene & Waste": 0.748,
-   "Construction & Civil Works": 0.741,
-   "Electrical & Energy": 0.691,
-   "Health & Medical": 0.649,
-   "ICT & Software": 0.741,
-   "Machinery, Plant & Spares": 0.566,
-   "Professional & Consulting": 0.751,
+   "Building Maintenance & Repairs": 0.725,
+   "Catering, Events & Travel": 0.73,
+   "Cleaning, Hygiene & Waste": 0.742,
+   "Construction & Civil Works": 0.758,
+   "Electrical & Energy": 0.694,
+   "Health & Medical": 0.646,
+   "ICT & Software": 0.75,
+   "Machinery, Plant & Spares": 0.584,
+   "Professional & Consulting": 0.758,
    "Property & Leasing": 0.889,
-   "Security Services": 0.818,
-   "Supplies, Printing & Uniforms": 0.723,
-   "Training & Development": 0.746,
-   "Transport, Fleet & Logistics": 0.622,
-   "Water & Sanitation": 0.661
+   "Security Services": 0.82,
+   "Supplies, Printing & Uniforms": 0.713,
+   "Training & Development": 0.739,
+   "Transport, Fleet & Logistics": 0.61,
+   "Water & Sanitation": 0.676
   }
  },
  "sector_sources": {
-  "rules": 4246,
-  "model": 2675,
-  "unclassified": 1888
+  "rules": 4408,
+  "model": 2758,
+  "unclassified": 1918
  },
  "digests": [
   {
