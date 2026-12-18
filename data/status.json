@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17 12:43",
- "open_tenders": 1644,
- "new_today": 32,
- "archive_size": 9117,
+ "updated": "2026-12-18 12:14",
+ "open_tenders": 1634,
+ "new_today": 42,
+ "archive_size": 9159,
  "llm_provider": null,
  "classifier": {
-  "training_examples": 14521,
-  "corpus_size": 30827,
+  "training_examples": 14536,
+  "corpus_size": 30869,
   "classes": [
    "Building Maintenance & Repairs",
    "Catering, Events & Travel",
@@ -24,42 +24,42 @@
    "Transport, Fleet & Logistics",
    "Water & Sanitation"
   ],
-  "cv_accuracy": 0.725,
-  "cv_macro_f1": 0.724,
+  "cv_accuracy": 0.727,
+  "cv_macro_f1": 0.725,
   "per_sector_f1": {
-   "Building Maintenance & Repairs": 0.735,
-   "Catering, Events & Travel": 0.714,
-   "Cleaning, Hygiene & Waste": 0.738,
-   "Construction & Civil Works": 0.757,
-   "Electrical & Energy": 0.701,
-   "Health & Medical": 0.664,
-   "ICT & Software": 0.745,
-   "Machinery, Plant & Spares": 0.584,
-   "Professional & Consulting": 0.752,
-   "Property & Leasing": 0.896,
-   "Security Services": 0.817,
-   "Supplies, Printing & Uniforms": 0.719,
-   "Training & Development": 0.739,
-   "Transport, Fleet & Logistics": 0.622,
-   "Water & Sanitation": 0.678
+   "Building Maintenance & Repairs": 0.74,
+   "Catering, Events & Travel": 0.726,
+   "Cleaning, Hygiene & Waste": 0.731,
+   "Construction & Civil Works": 0.751,
+   "Electrical & Energy": 0.706,
+   "Health & Medical": 0.661,
+   "ICT & Software": 0.751,
+   "Machinery, Plant & Spares": 0.588,
+   "Professional & Consulting": 0.753,
+   "Property & Leasing": 0.893,
+   "Security Services": 0.812,
+   "Supplies, Printing & Uniforms": 0.712,
+   "Training & Development": 0.748,
+   "Transport, Fleet & Logistics": 0.619,
+   "Water & Sanitation": 0.676
   }
  },
  "sector_sources": {
-  "rules": 4428,
-  "model": 2777,
-  "unclassified": 1912
+  "rules": 4443,
+  "model": 2799,
+  "unclassified": 1917
  },
  "digests": [
   {
    "profile": "Facilities services, Gauteng",
-   "new_matches": 1,
-   "closing_soon": 1,
+   "new_matches": 0,
+   "closing_soon": 0,
    "sent": []
   },
   {
    "profile": "ICT reseller, national",
-   "new_matches": 5,
-   "closing_soon": 5,
+   "new_matches": 0,
+   "closing_soon": 2,
    "sent": []
   }
  ]
