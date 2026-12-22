@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21 13:26",
- "open_tenders": 1636,
- "new_today": 19,
- "archive_size": 9181,
+ "updated": "2026-12-22 12:56",
+ "open_tenders": 1630,
+ "new_today": 4,
+ "archive_size": 9185,
  "llm_provider": null,
  "classifier": {
-  "training_examples": 14543,
-  "corpus_size": 30890,
+  "training_examples": 14546,
+  "corpus_size": 30894,
   "classes": [
    "Building Maintenance & Repairs",
    "Catering, Events & Travel",
@@ -27,27 +27,27 @@
   "cv_accuracy": 0.723,
   "cv_macro_f1": 0.72,
   "per_sector_f1": {
-   "Building Maintenance & Repairs": 0.731,
-   "Catering, Events & Travel": 0.711,
-   "Cleaning, Hygiene & Waste": 0.738,
-   "Construction & Civil Works": 0.743,
-   "Electrical & Energy": 0.694,
-   "Health & Medical": 0.661,
-   "ICT & Software": 0.751,
-   "Machinery, Plant & Spares": 0.574,
-   "Professional & Consulting": 0.753,
-   "Property & Leasing": 0.89,
-   "Security Services": 0.816,
-   "Supplies, Printing & Uniforms": 0.711,
-   "Training & Development": 0.747,
-   "Transport, Fleet & Logistics": 0.606,
-   "Water & Sanitation": 0.674
+   "Building Maintenance & Repairs": 0.739,
+   "Catering, Events & Travel": 0.71,
+   "Cleaning, Hygiene & Waste": 0.73,
+   "Construction & Civil Works": 0.749,
+   "Electrical & Energy": 0.696,
+   "Health & Medical": 0.66,
+   "ICT & Software": 0.75,
+   "Machinery, Plant & Spares": 0.572,
+   "Professional & Consulting": 0.751,
+   "Property & Leasing": 0.889,
+   "Security Services": 0.818,
+   "Supplies, Printing & Uniforms": 0.709,
+   "Training & Development": 0.749,
+   "Transport, Fleet & Logistics": 0.609,
+   "Water & Sanitation": 0.675
   }
  },
  "sector_sources": {
-  "rules": 4451,
-  "model": 2797,
-  "unclassified": 1933
+  "rules": 4454,
+  "model": 2787,
+  "unclassified": 1944
  },
  "digests": [
   {
@@ -59,7 +59,7 @@
   {
    "profile": "ICT reseller, national",
    "new_matches": 0,
-   "closing_soon": 5,
+   "closing_soon": 0,
    "sent": []
   }
  ]
