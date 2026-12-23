@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22 12:56",
- "open_tenders": 1630,
- "new_today": 4,
- "archive_size": 9185,
+ "updated": "2026-12-23 13:05",
+ "open_tenders": 1625,
+ "new_today": 1,
+ "archive_size": 9187,
  "llm_provider": null,
  "classifier": {
-  "training_examples": 14546,
-  "corpus_size": 30894,
+  "training_examples": 14547,
+  "corpus_size": 30896,
   "classes": [
    "Building Maintenance & Repairs",
    "Catering, Events & Travel",
@@ -24,35 +24,35 @@
    "Transport, Fleet & Logistics",
    "Water & Sanitation"
   ],
-  "cv_accuracy": 0.723,
-  "cv_macro_f1": 0.72,
+  "cv_accuracy": 0.722,
+  "cv_macro_f1": 0.719,
   "per_sector_f1": {
-   "Building Maintenance & Repairs": 0.739,
+   "Building Maintenance & Repairs": 0.732,
    "Catering, Events & Travel": 0.71,
-   "Cleaning, Hygiene & Waste": 0.73,
-   "Construction & Civil Works": 0.749,
-   "Electrical & Energy": 0.696,
-   "Health & Medical": 0.66,
-   "ICT & Software": 0.75,
-   "Machinery, Plant & Spares": 0.572,
-   "Professional & Consulting": 0.751,
-   "Property & Leasing": 0.889,
-   "Security Services": 0.818,
-   "Supplies, Printing & Uniforms": 0.709,
+   "Cleaning, Hygiene & Waste": 0.733,
+   "Construction & Civil Works": 0.752,
+   "Electrical & Energy": 0.694,
+   "Health & Medical": 0.65,
+   "ICT & Software": 0.747,
+   "Machinery, Plant & Spares": 0.576,
+   "Professional & Consulting": 0.753,
+   "Property & Leasing": 0.888,
+   "Security Services": 0.817,
+   "Supplies, Printing & Uniforms": 0.711,
    "Training & Development": 0.749,
-   "Transport, Fleet & Logistics": 0.609,
-   "Water & Sanitation": 0.675
+   "Transport, Fleet & Logistics": 0.6,
+   "Water & Sanitation": 0.672
   }
  },
  "sector_sources": {
-  "rules": 4454,
-  "model": 2787,
-  "unclassified": 1944
+  "rules": 4455,
+  "model": 2799,
+  "unclassified": 1933
  },
  "digests": [
   {
    "profile": "Facilities services, Gauteng",
-   "new_matches": 2,
+   "new_matches": 0,
    "closing_soon": 0,
    "sent": []
   },
