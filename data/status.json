@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23 13:05",
- "open_tenders": 1625,
- "new_today": 1,
- "archive_size": 9187,
+ "updated": "2026-12-24 13:07",
+ "open_tenders": 1630,
+ "new_today": 7,
+ "archive_size": 9194,
  "llm_provider": null,
  "classifier": {
-  "training_examples": 14547,
-  "corpus_size": 30896,
+  "training_examples": 14550,
+  "corpus_size": 30902,
   "classes": [
    "Building Maintenance & Repairs",
    "Catering, Events & Travel",
@@ -24,30 +24,30 @@
    "Transport, Fleet & Logistics",
    "Water & Sanitation"
   ],
-  "cv_accuracy": 0.722,
-  "cv_macro_f1": 0.719,
+  "cv_accuracy": 0.723,
+  "cv_macro_f1": 0.72,
   "per_sector_f1": {
-   "Building Maintenance & Repairs": 0.732,
-   "Catering, Events & Travel": 0.71,
-   "Cleaning, Hygiene & Waste": 0.733,
-   "Construction & Civil Works": 0.752,
-   "Electrical & Energy": 0.694,
-   "Health & Medical": 0.65,
-   "ICT & Software": 0.747,
-   "Machinery, Plant & Spares": 0.576,
-   "Professional & Consulting": 0.753,
-   "Property & Leasing": 0.888,
-   "Security Services": 0.817,
-   "Supplies, Printing & Uniforms": 0.711,
-   "Training & Development": 0.749,
-   "Transport, Fleet & Logistics": 0.6,
-   "Water & Sanitation": 0.672
+   "Building Maintenance & Repairs": 0.728,
+   "Catering, Events & Travel": 0.73,
+   "Cleaning, Hygiene & Waste": 0.736,
+   "Construction & Civil Works": 0.74,
+   "Electrical & Energy": 0.695,
+   "Health & Medical": 0.647,
+   "ICT & Software": 0.746,
+   "Machinery, Plant & Spares": 0.574,
+   "Professional & Consulting": 0.758,
+   "Property & Leasing": 0.895,
+   "Security Services": 0.805,
+   "Supplies, Printing & Uniforms": 0.717,
+   "Training & Development": 0.743,
+   "Transport, Fleet & Logistics": 0.614,
+   "Water & Sanitation": 0.679
   }
  },
  "sector_sources": {
-  "rules": 4455,
-  "model": 2799,
-  "unclassified": 1933
+  "rules": 4459,
+  "model": 2785,
+  "unclassified": 1950
  },
  "digests": [
   {
@@ -58,7 +58,7 @@
   },
   {
    "profile": "ICT reseller, national",
-   "new_matches": 0,
+   "new_matches": 1,
    "closing_soon": 0,
    "sent": []
   }
