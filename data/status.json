@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24 13:07",
- "open_tenders": 1630,
- "new_today": 7,
+ "updated": "2026-12-25 13:16",
+ "open_tenders": 1628,
+ "new_today": 0,
  "archive_size": 9194,
  "llm_provider": null,
  "classifier": {
@@ -58,8 +58,8 @@
   },
   {
    "profile": "ICT reseller, national",
-   "new_matches": 1,
-   "closing_soon": 0,
+   "new_matches": 0,
+   "closing_soon": 1,
    "sent": []
   }
  ]
